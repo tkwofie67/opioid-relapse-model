@@ -27,3 +27,7 @@ Python 3.12 or later.
 | `fit` | West Virginia illustration | `fig4.csv` |
 
 All rates are per month.
+
+## License
+
+MIT, see `LICENSE`. The death counts in `wv_deaths.csv` are public data from the National Center for Health Statistics.
