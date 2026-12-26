@@ -120,6 +120,9 @@ def hysteresis():
         rows += [(a, y[2], s) for y, s in equilibria({**FULL, "a_pa": a})]
     np.savetxt("fig3b.csv", rows, delimiter=",", header="a_pa,A,stable", fmt="%.6g")
     print("states at the fold:", [round(y[2]) for y, _ in equilibria({**FULL, "a_pa": lo}, 600)])
+    low = equilibria({**FULL, "a_pa": 1.5e-3}, 900)[0][0]
+    A = simulate({**FULL, "a_pa": 2e-3}, low, [0, 480, 960, 2400])[2]
+    print("addicted 0, 40, 80, 200 years after a_pa rises from 1.5e-3 to 2e-3:", A.round())
 
 
 def release():
